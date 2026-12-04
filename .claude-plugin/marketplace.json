@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "vanira",
-      "source": "./",
+      "source": "./plugins/vanira",
       "description": "Vanira voice AI: create calling agents, place a test call to your own phone, and check calls, transcripts, leads and campaign results."
     }
   ]
