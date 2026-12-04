@@ -1,0 +1,15 @@
+{
+  "name": "vanira",
+  "description": "Vanira voice AI for Claude: create calling agents, place a test call to your own phone, and check calls, transcripts, leads and campaign results.",
+  "owner": {
+    "name": "Vanira",
+    "url": "https://vanira.io"
+  },
+  "plugins": [
+    {
+      "name": "vanira",
+      "source": "./",
+      "description": "Vanira voice AI: create calling agents, place a test call to your own phone, and check calls, transcripts, leads and campaign results."
+    }
+  ]
+}
